@@ -1,0 +1,7 @@
+# Dependencies
+/node_modules
+/client/node_modules
+
+# Build & Vite
+/client/dist
+.vite
