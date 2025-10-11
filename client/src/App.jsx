@@ -68,7 +68,7 @@ const App = () => {
     <div className="min-h-screen bg-gray-800 flex flex-col items-center justify-center font-sans p-4">
       <div className="mb-3">
         <h1 className="text-4xl font-semibold text-center text-violet-600">Secret</h1>
-        <p className="text-center text-white">Mau kirim uneg-uneg ? boleeeeeh</p>
+        <p className="text-center text-white">tempat bebas misuh misuh</p>
       </div>
       <div className="w-full max-w-md bg-transparent border border-gray-500 rounded-2xl shadow-lg p-6 md:p-8">
 
